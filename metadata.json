@@ -1,0 +1,5 @@
+{
+  "name": "BillFlow - Invoice & Quotation Manager",
+  "description": "A professional minimalistic SaaS-style app for managing GST-compliant invoices and quotations locally in your browser.",
+  "requestFramePermissions": []
+}
